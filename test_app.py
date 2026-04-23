@@ -14,7 +14,7 @@ def client(app):
 def test_root_path(client):
     """Teste la route racine '/'."""
     response = client.get('/')
-    assert response.status_code == 404
+    assert response.status_code == 200
     assert b'<h1>Bienvenue !</h1>' in response.data
     assert b'/hello/VOTRE_NOM' in response.data
 
